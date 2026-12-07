@@ -1,0 +1,5 @@
+version=1.9
+file=Gitrap.exe
+size=518144
+sha256=39b34f94c32dc30956dec9647a832a238b518ee9e4d028b2a587579d7a518a5e
+notes=автообновление, Clean Voice, Monitor
