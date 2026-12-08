@@ -1,7 +1,7 @@
-version=1.12
+version=1.13
 file=Gitrap.exe
 size=619008
-sha256=da5fe9d18914b52b6f94f00de6d8f1d739b2069b2c276e9e9b44920502d6dec1
+sha256=0f6f4f59b81513e051c645a2974dacd8e3a766fbbab5c0000e6835a1b5f66816
 notes=новый раздел CS2: прогресс по демкам, все показатели, что тренировать, сезоны и обновления
 cs_version=2
 cs_file=cs/gitrap-cs.exe.gz
