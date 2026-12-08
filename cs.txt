@@ -5,3 +5,7 @@ season|FACEIT|10|2026-12-09T12:00:00Z|—|Мягкий сброс Elo и 10 ка
 season|Premier|5|2026-07-09T00:00:00Z|ждут после PGL Singapore Major (финал 13 декабря), Valve дату пока не объявляла|В этом сезоне Cache заменил Overpass.
 news|Singapore 2026 Major Hub|Вернули Cobblestone в матчмейкинг, открыли раздел PGL Singapore Major (Пикем, пропуск зрителя с монетой), добавили 8 музыкальных наборов.
 news|Premier Season Five|Начался 5 сезон Premier: Cache вместо Overpass, переделан урон от взрыва бомбы, новые коллекции в Арсенале.
+# recap|<faceit|premier>|<number>|<start ISO UTC>|<end ISO UTC or empty while running>
+recap|faceit|9|2026-08-05T11:00:00Z|2026-12-08T16:00:00Z
+recap|faceit|10|2026-12-09T12:00:00Z|
+recap|premier|5|2026-07-09T00:00:00Z|
