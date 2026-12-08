@@ -1,5 +1,5 @@
-version=1.10
+version=1.11
 file=Gitrap.exe
-size=523264
-sha256=a2309f8a3224c916b2c8046f9b79941774c97473c34f62aeeebdabcf15404441
-notes=твой голос в клипах Replay (громкость подстраивается сама, шумоподавление через Clean Voice)
+size=540160
+sha256=a011c58dacc776dcfbc459cc1c72cf6997908c2054c00cea34b069ac1422553a
+notes=Voice Changer: девочка, аниме-девочка, ребёнок, бас, демон, робот и другие + ползунки (раздел My Voice)
