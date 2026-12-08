@@ -81,3 +81,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 === boiler-writter (GPL-3.0) — https://github.com/akiver/boiler-writter ===
 Not included here. Gitrap downloads the official npm package @akiver/boiler-writter on the user's PC (checked by its npm sha512) to ask the user's own Steam client for their recent CS2 matches.
+
+=== CS Demo Manager (MIT) — https://github.com/akiver/cs-demo-manager ===
+Copyright (c) 2014-present AkiVer. The radar coordinates table (map position and scale) used by the 2D replay comes from CS Demo Manager's default-maps.mts (MIT License, same terms as cs-demo-analyzer above).
+Radar pictures are not included here: Gitrap downloads them on the user's PC from CS Demo Manager's repository (pinned commit b46fe0d8879a07210359df47756e4ce99644187d). The radar images themselves are Valve's Counter-Strike 2 overview maps.

@@ -1,8 +1,9 @@
-version=1.15
+version=1.16
 file=Gitrap.exe
-size=665088
-sha256=f57c7357b060db3f7f25b033a2d35e78f22d68fc04002722432b704456b22945
-notes=CS2: смотреть матч в 3D прямо в CS2 и твои моменты; демки Premier/MM скачиваются сами через Steam; вкладка FACEIT (ELO, статистика, сравнение с демками)
-cs_version=3
+size=730624
+sha256=a23e11be53cf0e26f930b14017ce1eae0a5e12861ddc879eba020d0ff3ceae6c
+notes=CS2: 2D-повтор матча прямо в Gitrap (раунды сверху, гранаты, выстрелы, нажми на смерть — увидишь, кто и откуда убил); вкладка Party — с кем из друзей ты выигрываешь чаще; FACEIT больше не просит никаких ключей
+cs_version=4
+cs_format=3
 cs_file=cs/gitrap-cs.exe.gz
-cs_sha256=e8e0d9f1e431600c4e94a20bd9d815b0c612599440f29201bf689db0b059d1a4
+cs_sha256=a38799d0b9f70bf229121a60e77ebe31948130b13681fb1caf8c3e4b4e475861
