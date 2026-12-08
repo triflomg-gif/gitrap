@@ -1,5 +1,5 @@
-version=1.9
+version=1.10
 file=Gitrap.exe
-size=518144
-sha256=39b34f94c32dc30956dec9647a832a238b518ee9e4d028b2a587579d7a518a5e
-notes=автообновление, Clean Voice, Monitor
+size=523264
+sha256=a2309f8a3224c916b2c8046f9b79941774c97473c34f62aeeebdabcf15404441
+notes=твой голос в клипах Replay (громкость подстраивается сама, шумоподавление через Clean Voice)
