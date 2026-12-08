@@ -1,5 +1,8 @@
-version=1.11
+version=1.12
 file=Gitrap.exe
-size=540160
-sha256=a011c58dacc776dcfbc459cc1c72cf6997908c2054c00cea34b069ac1422553a
-notes=Voice Changer: девочка, аниме-девочка, ребёнок, бас, демон, робот и другие + ползунки (раздел My Voice)
+size=619008
+sha256=da5fe9d18914b52b6f94f00de6d8f1d739b2069b2c276e9e9b44920502d6dec1
+notes=новый раздел CS2: прогресс по демкам, все показатели, что тренировать, сезоны и обновления
+cs_version=2
+cs_file=cs/gitrap-cs.exe.gz
+cs_sha256=ee5ab3a1ddf2fabd614543ca8ca4a19631a7dea42be81cc014f04197c1813bf6

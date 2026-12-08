@@ -1,0 +1,7 @@
+# Gitrap CS2 Hub data. Format:
+# season|<platform>|<number>|<start, ISO UTC>|<end text>|<note>
+# news|<words from Valve's official text, or yyyy-mm-dd>|<short summary in Russian>
+season|FACEIT|10|2026-12-09T12:00:00Z|—|Мягкий сброс Elo и 10 калибровочных матчей. Новые локации серверов, новый интерфейс и переделанная командная игра. 9 сезон закрывается 8 декабря в 16:00 UTC.
+season|Premier|5|2026-07-09T00:00:00Z|ждут после PGL Singapore Major (финал 13 декабря), Valve дату пока не объявляла|В этом сезоне Cache заменил Overpass.
+news|Singapore 2026 Major Hub|Вернули Cobblestone в матчмейкинг, открыли раздел PGL Singapore Major (Пикем, пропуск зрителя с монетой), добавили 8 музыкальных наборов.
+news|Premier Season Five|Начался 5 сезон Premier: Cache вместо Overpass, переделан урон от взрыва бомбы, новые коллекции в Арсенале.
