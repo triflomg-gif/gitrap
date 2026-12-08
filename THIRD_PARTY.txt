@@ -78,3 +78,6 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+=== boiler-writter (GPL-3.0) — https://github.com/akiver/boiler-writter ===
+Not included here. Gitrap downloads the official npm package @akiver/boiler-writter on the user's PC (checked by its npm sha512) to ask the user's own Steam client for their recent CS2 matches.

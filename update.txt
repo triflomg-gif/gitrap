@@ -1,8 +1,8 @@
-version=1.14
+version=1.15
 file=Gitrap.exe
-size=629248
-sha256=998918d28b6e23aa91de92e83fd4b232d975758609a89d70be89aa9cb9abd9ab
-notes=CS2: отдельно Premier / FACEIT / MM; перетащи демку в окно — разберётся сразу; новые демки из «Загрузок» и CS2 разбираются сами
-cs_version=2
+size=665088
+sha256=f57c7357b060db3f7f25b033a2d35e78f22d68fc04002722432b704456b22945
+notes=CS2: смотреть матч в 3D прямо в CS2 и твои моменты; демки Premier/MM скачиваются сами через Steam; вкладка FACEIT (ELO, статистика, сравнение с демками)
+cs_version=3
 cs_file=cs/gitrap-cs.exe.gz
-cs_sha256=ee5ab3a1ddf2fabd614543ca8ca4a19631a7dea42be81cc014f04197c1813bf6
+cs_sha256=e8e0d9f1e431600c4e94a20bd9d815b0c612599440f29201bf689db0b059d1a4
